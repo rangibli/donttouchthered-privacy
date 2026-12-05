@@ -17,9 +17,9 @@ ul{padding-left:22px}
 <body>
 <main>
 <h1>Don't touch the <b>red</b> — Privacy Policy</h1>
-<p class="meta">Last updated: December 4, 2026</p>
+<p class="meta">Last updated: December 5, 2026</p>
 
-<p><strong>In short: the game itself does not collect any personal data. Your nickname and scores stay on your phone. The app shows ads from Google AdMob, and Google may collect some data to show and measure those ads.</strong></p>
+<p><strong>In short: you can play without an account, and then your nickname and scores stay on your phone. If you choose to sign in with Google to use Groups (private leaderboards with friends), we store your nickname, your scores and your group memberships so the members of your groups can see them. The app shows ads from Google AdMob, and Google may collect some data to show and measure those ads.</strong></p>
 
 <h2>What stays on your device</h2>
 <p>To work, the game saves a few things in your phone's own storage. The game never sends them anywhere:</p>
@@ -29,6 +29,17 @@ ul{padding-left:22px}
 <li>Your settings (sound, music, vibration, color-blind mode) and the skin you picked.</li>
 </ul>
 <p>Uninstalling the app, or clearing its data in your phone's settings, deletes all of it.</p>
+
+<h2>Optional: Groups (sign in with Google)</h2>
+<p>Groups are optional. Only if you tap "Sign in with Google" in the app, we use Google Firebase (Authentication, Cloud Firestore, Cloud Functions, Cloud Messaging and Hosting) to run them. We then store:</p>
+<ul>
+<li>A user ID created by Firebase Authentication. We receive your Google account's email address and name from Google sign-in, but we do not show them to anyone; other players only see your nickname.</li>
+<li>Your nickname, your best scores (all-time, this month, this week, today) and the groups you created or joined.</li>
+<li>A notification token for your phone and your phone's language, so we can tell you when someone in your group passes your score. You can turn this off in Settings, or block notifications for the app in your phone's settings.</li>
+</ul>
+<p>What members of your groups see: your nickname and your scores in that group's leaderboards. Anyone with a group's invite link or code can join that group (up to 50 players).</p>
+<p>The data is stored on Google Cloud servers (Firebase project in the EU and Israel regions) and is used only to run Groups and notifications. We do not sell it or use it for ads.</p>
+<p><strong>Deleting your account:</strong> in the app, go to Settings &rarr; Delete account. This immediately deletes your sign-in, nickname, online scores, group memberships and notification tokens. You can also ask by email (see Contact, or <a href="https://dont-touch-the-red.web.app/delete-account">dont-touch-the-red.web.app/delete-account</a>); we delete it within 30 days. Signing out keeps your account; deleting removes it.</p>
 
 <h2>Ads (Google AdMob)</h2>
 <p>The Android app shows a full-screen ad from time to time between games (never while you are playing). Ads are provided by Google AdMob. To show ads, measure them and prevent fraud, Google's Mobile Ads SDK may automatically collect and share data such as:</p>
@@ -43,14 +54,16 @@ ul{padding-left:22px}
 
 <h2>What we do not do</h2>
 <ul>
-<li>No account or sign-in is needed.</li>
-<li>We do not run our own servers, analytics or tracking, and we do not sell data.</li>
+<li>No account or sign-in is needed to play. Signing in is only for Groups.</li>
+<li>We do not use analytics or tracking, and we do not sell data.</li>
 <li>No access to your contacts, location (GPS), camera, microphone or files.</li>
 </ul>
 
 <h2>Permissions</h2>
 <ul>
-<li><strong>Internet</strong> and <strong>advertising ID</strong>: used only by Google AdMob to load and measure ads. The game itself works offline.</li>
+<li><strong>Internet</strong>: used by Google AdMob to load ads, and by Groups if you sign in. The game itself works offline.</li>
+<li><strong>Advertising ID</strong>: used only by Google AdMob.</li>
+<li><strong>Notifications</strong>: only to tell you when someone in your group passes you. The app asks first; you can say no.</li>
 <li><strong>Vibration</strong>: short haptic feedback. You can turn it off in Settings.</li>
 </ul>
 
@@ -58,7 +71,7 @@ ul{padding-left:22px}
 <p>The game is not directed at children under 13. We do not knowingly collect information from children.</p>
 
 <h2>Changes</h2>
-<p>If a future version changes what data is used (for example, an online leaderboard with friends), this page will be updated before that version is released.</p>
+<p>If a future version changes what data is used, this page will be updated before that version is released.</p>
 
 <h2>Contact</h2>
 <p>Ran Gibli — <a id="email" href="mailto:rangibli123@gmail.com">rangibli123@gmail.com</a></p>
